@@ -18,14 +18,14 @@
 
   （1）在范围内随机n个不同的随机数
 
-      `randomDiffInRange(final long startInclusive, final long endExclusive, int randomCount) `
+      randomDiffInRange(final long startInclusive, final long endExclusive, int randomCount) 
 
   （2）乱顺序，重新排列List
 
-      `rearrange(List<T> list)`
+      rearrange(List<T> list)
 
   （3）打乱顺序，并从中随机选取几个
 
-      `randomDiffInRearrange(List<K> list, int totalRandomCount)`
+      randomDiffInRearrange(List<K> list, int totalRandomCount)
 
 
