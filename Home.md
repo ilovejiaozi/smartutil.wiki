@@ -28,4 +28,7 @@
 
       randomDiffInRearrange(List<K> list, int totalRandomCount)
 
+5 SmartXmlUtil 读取xml的工具类，方便你快速读取xml，并且支持数据类型转换。
+
+
 
